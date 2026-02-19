@@ -1,0 +1,24 @@
+{
+  "name": "emission-landing",
+  "version": "1.0.0",
+  "description": "Test suite for SMARTShip Emissions Landing page",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "test",
+    "automation",
+    "smartship",
+    "emissions"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  }
+}

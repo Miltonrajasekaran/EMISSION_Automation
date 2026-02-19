@@ -1,0 +1,25 @@
+{
+  "name": "emission-list-view",
+  "version": "1.0.0",
+  "description": "Test suite for SMARTShip Emissions Fleet List View page",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "test",
+    "automation",
+    "smartship",
+    "emissions",
+    "list-view"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.45.0"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "emission-cluade",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "npm test --workspace=packages/emission-landing",
+    "test:headed": "npm run test:headed --workspace=packages/emission-landing",
+    "test:debug": "npm run test:debug --workspace=packages/emission-landing",
+    "test:ui": "npm run test:ui --workspace=packages/emission-landing",
+    "test:report": "npm run test:report --workspace=packages/emission-landing",
+
+    "test:list-view": "npm test --workspace=packages/emission-list-view",
+    "test:list-view:headed": "npm run test:headed --workspace=packages/emission-list-view",
+    "test:list-view:debug": "npm run test:debug --workspace=packages/emission-list-view",
+    "test:list-view:ui": "npm run test:ui --workspace=packages/emission-list-view",
+    "test:list-view:report": "npm run test:report --workspace=packages/emission-list-view",
+
+    "test:all": "npm test --workspace=packages/emission-landing && npm test --workspace=packages/emission-list-view"
+  }
+}
